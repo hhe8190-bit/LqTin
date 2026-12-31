@@ -1,2 +1,0 @@
-# LqTin
-TrịnhDz
