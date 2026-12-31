@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrinhdzBloxKid | Delta, Script & Key</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #fdeef2;
+      color: #3a1c28;
+      padding: 28px 16px 48px;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 440px;
+    }
+    .profile {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .avatar-ring {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 4px;
+      background: #f26b8a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #fff;
+    }
+    h1 {
+      font-size: 24px;
+      color: #6b0f2b;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 13px;
+      color: #7d5a67;
+    }
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #9e1b44;
+      margin: 20px 0 10px;
+      text-transform: uppercase;
+    }
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 18px rgba(107, 15, 43, 0.06);
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      border: 0;
+      width: 100%;
+      text-align: left;
+    }
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #14171f;
+      flex-shrink: 0;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 800;
+      background: #ff6a1a;
+      color: #fff;
+      padding: 2px 7px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .card-sub {
+      font-size: 13px;
+      color: #5b4850;
+      margin-top: 3px;
+      line-height: 1.35;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #3a1c28;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .toast.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="profile">
+      <div class="avatar-ring">
+        <img class="avatar" src="avatar.jpg.JPEG" alt="TrinhdzBloxKid">
+      </div>
+      <h1>TrinhdzBloxKid</h1>
+      <p class="subtitle">Blox Fruits | Delta 2.750 | Script &amp; Key</p>
+    </header>
+
+    <div class="section-title">TrịnhDz</div>
+    <a class="card" href="#delta-standard" onclick="notify('Mở link tải Delta 2.750'); return false;">
+      <img class="card-icon" src="avatar.jpg.JPEG" alt="Delta 2.750">
+      <div>
+        <div class="card-title">Delta 2.750 <span class="badge">NEW</span></div>
+        <div class="card-sub">Bấm để mở link tải trực tiếp • Cập nhật: 31/12/2026</div>
+      </div>
+    </a>
+
+    <a class="card" href="#delta-ios" onclick="notify('Mở link tải Delta 2.750 iOS'); return false;">
+      <img class="card-icon" src="avatar.jpg.JPEG" alt="Delta 2.750 iOS">
+      <div>
+        <div class="card-title">Delta 2.750 ios <span class="badge">NEW</span></div>
+        <div class="card-sub">Bấm để mở link tải trực tiếp • Cập nhật: 31/12/2026</div>
+      </div>
+    </a>
+
+    <div class="section-title">Script</div>
+    <button class="card" type="button" onclick="copyText('loadstring(game:HttpGet(\"https://example.com/realkid.lua\"))()', 'Đã copy lệnh loadstring realkid')">
+      <img class="card-icon" src="avatar.jpg.JPEG" alt="realkid">
+      <div>
+        <div class="card-title">realkid <span class="badge">NEW</span></div>
+        <div class="card-sub">Bấm để Copy nhanh lệnh loadstring</div>
+      </div>
+    </button>
+
+    <div class="section-title">Key</div>
+    <button class="card" type="button" onclick="copyText('KEYNAYLAKEYFAKE222', 'Đã copy key KEYNAYLAKEYFAKE222')">
+      <img class="card-icon" src="avatar.jpg.JPEG" alt="Key realkid">
+      <div>
+        <div class="card-title">Key realkid <span class="badge">NEW</span></div>
+        <div class="card-sub">KEYNAYLAKEYFAKE222 • Bấm để Copy key</div>
+      </div>
+    </button>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const avatarUrl = "avatar.jpg.JPEG";
+    function notify(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2000);
+    }
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => notify(msg)).catch(() => notify(msg));
+      } else {
+        notify(msg);
+      }
+    }
+  </script>
+</body>
+</html>
